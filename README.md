@@ -7,9 +7,9 @@
 **An AI-powered software development platform that turns ideas into working digital products.**
 
 [![Website](https://img.shields.io/badge/Website-dreamagent.xyz-7950F2?style=for-the-badge)](https://dreamagent.xyz/)
-[![GitHub](https://img.shields.io/badge/GitHub-Dream%20Agent-181717?style=for-the-badge&logo=github)](https://github.com/dreamagentxyz/dreamagent)
+[![GitHub](https://img.shields.io/badge/GitHub-Dream%20Agent-181717?style=for-the-badge&logo=github)](https://github.com/dreamagent-xyz/dreamagent)
 
-[Explore Dream Agent](https://dreamagent.xyz/) · [GitHub Repository](https://github.com/dreamagentxyz/dreamagent)
+[Explore Dream Agent](https://dreamagent.xyz/) · [GitHub Repository](https://github.com/dreamagent-xyz/dreamagent)
 
 </div>
 
@@ -91,7 +91,7 @@ We believe that creating software should begin with an idea, not a barrier. Drea
 ## Official links
 
 - Website: [https://dreamagent.xyz/](https://dreamagent.xyz/)
-- GitHub: [github.com/dreamagentxyz/dreamagent](https://github.com/dreamagentxyz/dreamagent)
+- GitHub: [github.com/dreamagentxyz/dreamagent](https://github.com/dreamagent-xyz/dreamagent)
 
 ## About this repository
 
